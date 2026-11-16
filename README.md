@@ -20,7 +20,7 @@
 
 ## 💡 About Me
 
-- 💼 Working as a **Software Java Engineer at Flahcloud Software Private Limited**, developing Java and Spring Boot applications.
+- 💼 Working as a **Associate Software Engineer at Flahcloud Software Private Limited**, developing Java and Spring Boot applications.
 - 💻 **2 years 8 months of professional experience** in Java development, REST APIs, Microservices and database integration.
 - 🛡️ I focus on **secure backend development**: Spring Security, JWT authentication and role-based access control.
 - 🧩 **200+ LeetCode problems solved**, and I keep sharpening my DSA and problem-solving skills.
