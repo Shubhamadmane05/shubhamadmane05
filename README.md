@@ -104,7 +104,7 @@ An education platform built to deliver an interactive learning experience.
 
 ### Software Java Engineer — Flahcloud Software Private Limited
 
-📅 March 2024 – Present &nbsp;|&nbsp; 📍 Hyderabad, Telangana  
+📅 May 2024 – Present &nbsp;|&nbsp; 📍 Hyderabad, Telangana  
 **Experience: 2 Years 8 Months**
 
 - Develop and maintain Java and Spring Boot applications using OOP principles, Collections and exception handling.
@@ -130,7 +130,7 @@ An education platform built to deliver an interactive learning experience.
 
 ### Java Full Stack Development Training — Naresh IT
 
-📅 September 2023 – February 2024 &nbsp;|&nbsp; 📍 Hyderabad
+📅 September 2023 – March 2024 &nbsp;|&nbsp; 📍 Hyderabad
 
 - Completed intensive full-stack training in **Core Java, Advanced Java (JDBC, Servlets, JSP), Spring, Spring Boot and MySQL**, building a strong backend foundation.
 - Built responsive UIs with **HTML, CSS, JavaScript and Bootstrap**, integrated with REST APIs.
